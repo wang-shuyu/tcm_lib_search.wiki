@@ -1,0 +1,1 @@
+TCM_LIB_SEARCH provides utilities to automatically extract traditional Chinese medicine formula from vast amount of medical literatures, and enables literature retrieval based on formula constituents.
